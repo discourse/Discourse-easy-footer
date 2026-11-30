@@ -5,3 +5,74 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    settings:
+      heading:
+        description: "Text för sidfotens rubrik – du kan till exempel använda webbplatsens namn – högst 60 tecken"
+      blurb:
+        description: "Skriv en kort presentation av gemenskapen – högst 300 tecken"
+      sections:
+        description: "Avsnitt som ska visas i sidfoten"
+        schema:
+          properties:
+            text:
+              label: Text
+              description: Text som visas för avsnittet
+            title:
+              label: Hovringstext
+              description: Avsnittets title-attribut, som visas som hovringstext
+            links:
+              text:
+                label: Text
+                description: Text för länken
+              url:
+                label: URL
+                description: Webbadressen som länken leder till
+              target:
+                label: Öppnas i
+                description: Anger var länken öppnas
+              title:
+                label: Hovringstext
+                description: Länkens title-attribut, som visas som hovringstext
+              referrer_policy:
+                label: Referreringspolicy
+                description: Länkens HTML-attribut referrerpolicy
+      small_links:
+        description: "Små länkar längst ned i sidfoten, till exempel användarvillkor och integritetspolicy"
+        schema:
+          properties:
+            text:
+              label: Text
+              description: Text för länken
+            url:
+              label: URL
+              description: Webbadressen som länken leder till
+            target:
+              label: Öppnas i
+              description: Anger var länken öppnas
+            css_class:
+              label: CSS-klass
+              description: Valfri extra CSS-klass för länken (t.ex. 'custom-class')
+      social_links:
+        description: "Länkar till sociala medier som du vill lägga till i sidfoten"
+        schema:
+          properties:
+            text:
+              label: Text
+              description: Text för länken
+            title:
+              label: Hovringstext
+              description: Länkens title-attribut, som visas som hovringstext
+            url:
+              label: URL
+              description: Webbadressen som länken leder till
+            target:
+              label: Öppnas i
+              description: Anger var länken öppnas
+            icon_name:
+              label: Ikonnamn
+              description: Namn på Font Awesome 6-ikon (ikoner för varumärken måste ha prefixet 'fab-')
+      show_footer_on_login_required_page:
+        description: "Markera det här om sidfoten ska visas på sidan som kräver inloggning (gäller bara om webbplatsen är privat)"
+      svg_icons:
+        description: "Lista över Font Awesome 6-ikoner som används i inställningen för sociala länkar ovan."
